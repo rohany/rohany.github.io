@@ -4,7 +4,7 @@ title = "Home"
 
 # About
 
-I am currently a member of the technical staff at Anthropic. I recently
+I am currently a member of the technical staff at Anthropic working on applied formal methods. I recently
 completed a PhD in computer science at Stanford University, focusing
 on compilers and parallel programming systems. I was advised by [Alex Aiken](http://theory.stanford.edu/~aiken/)
 and [Fredrik Kjolstad](http://fredrikbk.com/). During my PhD, I was also a part-time
